@@ -1,5 +1,3 @@
-    WebhookUrl   = ni.l,   -- UNSET: paste your own "https://discord.com/api/webhooks/1572875181637107734/8QdhjaXPAqlz7WHgYPUkVEjVhrgaZBkPwXdU4TOnJynpcQYm_ylvKW6-snAWkJId_TsQ" here
-    WebhookName  = "APL UIRecon",
 local HttpService = game:GetService("HttpService")
 
 local function getRequest()
